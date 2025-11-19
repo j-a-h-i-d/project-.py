@@ -23,7 +23,7 @@ while True:
             order_total += manu[item]
             print(f" Item {item} has been added to your order")
         else:
-             print(f"Sorry \U0001F614 sir & mam, Ordered item {item_2} is not available yet!")
+             print(f"Sorry \U0001F614 sir & mam, Ordered item {item} is not available yet!")
     else:
         another_order == "No"
         break
